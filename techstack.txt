@@ -1,0 +1,7 @@
+This portfolio project uses the following tech stack:
+- HTML5
+- CSS3 (Vanilla CSS with variables and animations)
+- JavaScript (Vanilla JS for DOM manipulation)
+- Vite (Development server and bundler)
+- Devicon (Icons)
+- Google Fonts (Bebas Neue, Oswald, Outfit)
